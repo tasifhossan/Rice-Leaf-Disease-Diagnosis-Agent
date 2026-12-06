@@ -1,12 +1,26 @@
 """Gradio web UI for the Rice Leaf Disease Diagnosis Agent."""
 
 import html
+import os
 from pathlib import Path
 from typing import Any, Optional
 
+from dotenv import load_dotenv
+
+os.environ["GRADIO_ANALYTICS_ENABLED"] = "False"
+
 import gradio as gr
 
-from agent import run_agent
+from agent import LLMUnavailable, run_agent
+from local_agent import run_local
+
+load_dotenv()
+DEFAULT_OFFLINE_MODE = os.getenv("OFFLINE_MODE", "0").strip().lower() in {"1", "true", "yes"}
+OFFLINE_BANNER_HTML = (
+    '<div class="offline-banner" role="status">'
+    "Offline mode: answers use fixed rules, not the Gemini agent."
+    "</div>"
+)
 
 THEME = gr.themes.Base(
     font=[gr.themes.GoogleFont("Atkinson Hyperlegible"), "system-ui", "sans-serif"],
@@ -120,6 +134,19 @@ footer, .gradio-container footer {
   padding: 0;
   font-size: 0.9rem;
   color: var(--muted);
+}
+
+.offline-banner {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  background: #F5E6C4;
+  border: 1px solid var(--clarify);
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
 }
 
 .verdict-card {
@@ -482,16 +509,18 @@ def handle_submit(
     user_text: str,
     image_path: Optional[str],
     city: str,
+    offline_mode: bool,
     chat_history: list[dict[str, str]],
     agent_history: list[Any],
     current_image: Optional[str],
     session_trace: list[dict[str, Any]],
     latest_classify: Optional[dict[str, Any]],
 ):
-    """Handle user message/image submission with loading state and per-session state."""
+    """Handle user message/image submission with online/offline fallback and state."""
     chat_history = list(chat_history or [])
     session_trace = list(session_trace or [])
     text = (user_text or "").strip()
+    banner = OFFLINE_BANNER_HTML if offline_mode else ""
 
     is_new_image = bool(image_path) and image_path != current_image
     if is_new_image:
@@ -512,6 +541,7 @@ def handle_submit(
                     current_image,
                     session_trace,
                     latest_classify,
+                    banner,
                     _render_verdict_card(latest_classify),
                     _render_trace_timeline(session_trace),
                     gr.update(value="Check leaf"),
@@ -531,6 +561,7 @@ def handle_submit(
                 current_image,
                 session_trace,
                 latest_classify,
+                banner,
                 _render_verdict_card(latest_classify),
                 _render_trace_timeline(session_trace),
                 gr.update(value="Check leaf"),
@@ -549,23 +580,46 @@ def handle_submit(
         current_image,
         session_trace,
         latest_classify,
+        banner,
         _render_verdict_card(latest_classify),
         _render_trace_timeline(session_trace),
         gr.update(value="Send reply"),
     )
 
+    used_local = bool(offline_mode)
     try:
-        reply, updated_history, trace = run_agent(
-            history=agent_history,
-            user_text=text,
-            image_path=pass_image,
-            city=city,
-        )
+        if offline_mode:
+            reply, updated_history, trace = run_local(
+                history=agent_history,
+                user_text=text,
+                image_path=pass_image,
+                city=city,
+            )
+        else:
+            try:
+                reply, updated_history, trace = run_agent(
+                    history=agent_history,
+                    user_text=text,
+                    image_path=pass_image,
+                    city=city,
+                )
+            except LLMUnavailable:
+                used_local = True
+                fallback_hist = agent_history or (
+                    [{"classify_result": latest_classify}] if latest_classify is not None else []
+                )
+                reply, updated_history, trace = run_local(
+                    history=fallback_hist,
+                    user_text=text,
+                    image_path=pass_image,
+                    city=city,
+                )
     except Exception as exc:
         reply = f"Error running diagnosis agent: {exc}"
         updated_history = agent_history
         trace = []
 
+    banner = OFFLINE_BANNER_HTML if used_local else ""
     session_trace.extend(trace)
     new_classify = _extract_classify_result(trace)
     if new_classify is not None:
@@ -585,6 +639,7 @@ def handle_submit(
         current_image,
         session_trace,
         latest_classify,
+        banner,
         _render_verdict_card(latest_classify, follow_up_question=follow_up_q),
         _render_trace_timeline(session_trace),
         gr.update(value="Send reply"),
@@ -602,13 +657,14 @@ def handle_new_case():
         None,
         [],
         None,
+        "",
         _render_verdict_card(None),
         _render_trace_timeline([]),
         gr.update(value="Check leaf"),
     )
 
 
-with gr.Blocks(title="Rice leaf disease diagnosis agent") as demo:
+with gr.Blocks(title="Rice leaf disease diagnosis agent", analytics_enabled=False) as demo:
     gr.HTML(
         """
         <div class="app-header">
@@ -635,9 +691,17 @@ with gr.Blocks(title="Rice leaf disease diagnosis agent") as demo:
                 label="City (optional)",
                 placeholder="e.g., Dhaka",
             )
+            offline_checkbox = gr.Checkbox(
+                label="Offline mode (no Gemini)",
+                value=DEFAULT_OFFLINE_MODE,
+            )
             new_case_btn = gr.Button("New case", variant="secondary")
 
         with gr.Column(scale=7):
+            offline_banner = gr.HTML(
+                OFFLINE_BANNER_HTML if DEFAULT_OFFLINE_MODE else "",
+                elem_classes=["no-pad-html"],
+            )
             verdict_display = gr.HTML(
                 _render_verdict_card(None),
                 elem_classes=["no-pad-html"],
@@ -658,6 +722,7 @@ with gr.Blocks(title="Rice leaf disease diagnosis agent") as demo:
         msg_input,
         image_input,
         city_input,
+        offline_checkbox,
         chatbot,
         agent_history_state,
         current_image_state,
@@ -671,6 +736,7 @@ with gr.Blocks(title="Rice leaf disease diagnosis agent") as demo:
         current_image_state,
         session_trace_state,
         latest_classify_state,
+        offline_banner,
         verdict_display,
         trace_display,
         send_btn,
@@ -690,6 +756,7 @@ with gr.Blocks(title="Rice leaf disease diagnosis agent") as demo:
             current_image_state,
             session_trace_state,
             latest_classify_state,
+            offline_banner,
             verdict_display,
             trace_display,
             send_btn,

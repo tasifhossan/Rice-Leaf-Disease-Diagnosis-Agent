@@ -143,7 +143,7 @@ def get_weather(city: str) -> dict[str, Any]:
         geo_resp = requests.get(
             "https://geocoding-api.open-meteo.com/v1/search",
             params={"name": city_name, "count": 1, "language": "en", "format": "json"},
-            timeout=10,
+            timeout=5,
         )
         geo_resp.raise_for_status()
         geo_data = geo_resp.json()
@@ -168,7 +168,7 @@ def get_weather(city: str) -> dict[str, Any]:
                 "forecast_days": 3,
                 "timezone": "auto",
             },
-            timeout=10,
+            timeout=5,
         )
         fc_resp.raise_for_status()
         fc_data = fc_resp.json()

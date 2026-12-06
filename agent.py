@@ -15,6 +15,10 @@ load_dotenv()
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 MAX_ITERATIONS = 6
 
+
+class LLMUnavailable(Exception):
+    """Raised when Gemini cannot be reached due to key, quota, or network errors."""
+
 SYSTEM_PROMPT = """You are a helpful agricultural assistant for diagnosing rice leaf diseases.
 
 Rules:
@@ -34,16 +38,24 @@ TOOL_MAP = {
 }
 
 _CLIENT: Optional[genai.Client] = None
+_CLIENT_KEY: Optional[str] = None
 
 
 def _get_client() -> genai.Client:
     """Lazily create the Gemini client using GEMINI_API_KEY from .env."""
-    global _CLIENT
-    if _CLIENT is None:
-        api_key = os.getenv("GEMINI_API_KEY")
-        if not api_key:
-            raise ValueError("GEMINI_API_KEY is not set in .env or environment.")
-        _CLIENT = genai.Client(api_key=api_key)
+    global _CLIENT, _CLIENT_KEY
+    api_key = os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise LLMUnavailable("GEMINI_API_KEY is not set in .env or environment.")
+    if _CLIENT is None or _CLIENT_KEY != api_key:
+        _CLIENT = genai.Client(
+            api_key=api_key,
+            http_options=types.HttpOptions(
+                timeout=15000,
+                retry_options=types.HttpRetryOptions(attempts=1),
+            ),
+        )
+        _CLIENT_KEY = api_key
     return _CLIENT
 
 
@@ -92,10 +104,7 @@ def run_agent(
         types.Content(role="user", parts=[types.Part.from_text(text=prompt)])
     )
 
-    try:
-        client = _get_client()
-    except ValueError as exc:
-        return f"Configuration error: {exc}", updated_history, trace
+    client = _get_client()
 
     config = types.GenerateContentConfig(
         system_instruction=SYSTEM_PROMPT,
@@ -104,20 +113,21 @@ def run_agent(
     )
 
     for _ in range(MAX_ITERATIONS):
+        gemini_contents = [
+            item
+            for item in updated_history
+            if not (isinstance(item, dict) and "classify_result" in item)
+        ]
         try:
             response = client.models.generate_content(
                 model=GEMINI_MODEL,
-                contents=updated_history,
+                contents=gemini_contents,
                 config=config,
             )
         except errors.APIError as exc:
-            return (
-                f"Gemini API error ({exc.code}): {exc.message}. Please try again shortly.",
-                updated_history,
-                trace,
-            )
+            raise LLMUnavailable(f"Gemini API error ({exc.code}): {exc.message}") from exc
         except Exception as exc:
-            return f"Unexpected error calling Gemini: {exc}", updated_history, trace
+            raise LLMUnavailable(f"Gemini unavailable: {exc}") from exc
 
         if response.candidates and response.candidates[0].content is not None:
             # Preserve the exact Content object returned by the SDK (including thought/metadata).
