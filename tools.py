@@ -70,7 +70,14 @@ def classify_leaf(image_path: str) -> dict[str, Any]:
         return {"error": f"Image file not found: {image_path}"}
 
     with Image.open(path) as img:
-        rgb = img.convert("RGB").resize(IMAGE_SIZE)
+        rgb = img.convert("RGB")
+        w, h = rgb.size
+        if w != h:
+            side = min(w, h)
+            left = (w - side) // 2
+            top = (h - side) // 2
+            rgb = rgb.crop((left, top, left + side, top + side))
+        rgb = rgb.resize(IMAGE_SIZE)
         arr = np.asarray(rgb, dtype=np.float32)
 
     batch = preprocess_image(np.expand_dims(arr, axis=0))

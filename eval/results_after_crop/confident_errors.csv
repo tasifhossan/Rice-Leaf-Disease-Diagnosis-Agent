@@ -1,0 +1,33 @@
+dataset,path,true_label,predicted_label,confidence
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_148.jpg,Bacterial Leaf Blight,Rice Blast,0.9814
+test_set,data\rice\test\Blast\BLAST2_001.jpg,Rice Blast,Brown Spot,0.926
+test_set,data\rice\test\Blast\BLAST6_017.jpg,Rice Blast,Brown Spot,0.8607
+test_set,data\rice\test\Blast\BLAST8_160.jpg,Rice Blast,Brown Spot,0.8709
+hard_set,eval\hard_set\Bacterialblight\sb_wb_12.jpg,Bacterial Leaf Blight,Rice Blast,0.9507
+hard_set,eval\hard_set\Bacterialblight\sb_wb_141.jpg,Bacterial Leaf Blight,Rice Blast,0.9695
+hard_set,eval\hard_set\Bacterialblight\sb_wb_149.jpg,Bacterial Leaf Blight,Rice Blast,0.9756
+hard_set,eval\hard_set\Bacterialblight\sb_wb_188.jpg,Bacterial Leaf Blight,Rice Blast,0.8253
+hard_set,eval\hard_set\Bacterialblight\sb_wb_21.jpg,Bacterial Leaf Blight,Rice Blast,0.9425
+hard_set,eval\hard_set\Bacterialblight\sb_wb_42.jpg,Bacterial Leaf Blight,Rice Blast,0.9969
+hard_set,eval\hard_set\Bacterialblight\sb_wb_54.jpg,Bacterial Leaf Blight,Rice Blast,0.9766
+hard_set,eval\hard_set\Bacterialblight\sb_wb_56.jpg,Bacterial Leaf Blight,Rice Blast,0.877
+hard_set,eval\hard_set\Bacterialblight\sb_wb_58.jpg,Bacterial Leaf Blight,Rice Blast,0.9516
+hard_set,eval\hard_set\Bacterialblight\sb_wb_69.jpg,Bacterial Leaf Blight,Rice Blast,0.9404
+hard_set,eval\hard_set\Bacterialblight\sb_wb_73.jpg,Bacterial Leaf Blight,Rice Blast,0.9437
+hard_set,eval\hard_set\Bacterialblight\sb_wb_76.jpg,Bacterial Leaf Blight,Rice Blast,0.9475
+hard_set,eval\hard_set\Bacterialblight\sb_wb_81.jpg,Bacterial Leaf Blight,Rice Blast,0.9783
+hard_set,eval\hard_set\Blast\rb_wb_47.jpg,Rice Blast,Tungro Virus Disease,0.9282
+hard_set,eval\hard_set\Brownspot\bs_wb_1.jpg,Brown Spot,Rice Blast,0.9928
+hard_set,eval\hard_set\Brownspot\bs_wb_33.jpg,Brown Spot,Bacterial Leaf Blight,0.8832
+hard_set,eval\hard_set\Brownspot\bs_wb_42.jpg,Brown Spot,Tungro Virus Disease,0.9384
+hard_set,eval\hard_set\Brownspot\bs_wb_47.jpg,Brown Spot,Rice Blast,0.806
+hard_set,eval\hard_set\Brownspot\bs_wb_57.jpg,Brown Spot,Rice Blast,0.991
+hard_set,eval\hard_set\Brownspot\bs_wb_6.jpg,Brown Spot,Rice Blast,0.9909
+hard_set,eval\hard_set\Brownspot\bs_wb_75.jpg,Brown Spot,Rice Blast,0.9993
+hard_set,eval\hard_set\Brownspot\bs_wb_8.jpg,Brown Spot,Rice Blast,0.9959
+hard_set,eval\hard_set\Brownspot\bs_wb_85.jpg,Brown Spot,Rice Blast,0.9857
+hard_set,eval\hard_set\Brownspot\bs_wb_89.jpg,Brown Spot,Rice Blast,0.8242
+hard_set,eval\hard_set\Tungro\rt_wb_104.jpg,Tungro Virus Disease,Rice Blast,0.8674
+hard_set,eval\hard_set\Tungro\rt_wb_113.jpg,Tungro Virus Disease,Rice Blast,0.9885
+hard_set,eval\hard_set\Tungro\rt_wb_2.jpg,Tungro Virus Disease,Rice Blast,0.8616
+hard_set,eval\hard_set\Tungro\rt_wb_48.jpg,Tungro Virus Disease,Rice Blast,0.8611

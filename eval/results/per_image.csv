@@ -1,0 +1,693 @@
+dataset,path,true_label,predicted_label,confidence,decision,correct
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_026.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8979,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_036.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9982,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_037.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9895,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_051.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_088.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9817,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_090.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9817,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_094.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9815,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_104.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9975,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_110.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9359,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_111.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8667,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_115.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.7125,clarify,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_121.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9921,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_134.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9846,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_137.JPG,Bacterial Leaf Blight,Rice Blast,0.7397,clarify,False
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_138.JPG,Bacterial Leaf Blight,Rice Blast,0.6799,clarify,False
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_141.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9988,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_148.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.5122,clarify,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_161.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9989,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_215.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_224.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT3_243.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9999,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_004.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9577,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_015.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9431,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_044.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9475,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_055.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_062.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9906,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_064.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.6161,clarify,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_076.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9976,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_085.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9981,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_087.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8964,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_107.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9994,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_115.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9995,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_129.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9957,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_135.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9937,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_139.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9837,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_140.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9947,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_148.jpg,Bacterial Leaf Blight,Rice Blast,0.9814,answer,False
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_156.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_163.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_174.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9682,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_190.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9896,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_205.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9959,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_241.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9966,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_254.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_255.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9975,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT4_263.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_009.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9417,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_012.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9997,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_015.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9779,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_056.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9855,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_061.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9994,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_102.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9984,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_103.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8825,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_109.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9609,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_115.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9809,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_116.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9996,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_120.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_154.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9728,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_156.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_184.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8085,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_185.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9738,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_188.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9959,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_194.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9772,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_195.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9909,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_196.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9229,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_209.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9998,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_220.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9999,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_222.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8249,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_252.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9964,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERAILBLIGHT5_258.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9999,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_010.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8873,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_011.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9855,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_013.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9855,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_025.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9928,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_035.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9962,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_043.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.7855,clarify,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_064.jpg,Bacterial Leaf Blight,Rice Blast,0.6307,clarify,False
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_080.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9366,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_083.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9278,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_088.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8867,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_089.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.987,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_094.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9228,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_109.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9984,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_135.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9871,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_141.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9994,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_145.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9678,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_152.jpg,Bacterial Leaf Blight,Rice Blast,0.7616,clarify,False
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_153.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8547,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_200.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9966,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_207.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8607,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_222.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9325,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT1_244.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9986,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_014.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.998,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_021.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_023.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.719,clarify,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_027.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9945,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_028.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9861,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_037.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9907,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_051.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_055.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_066.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9236,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_070.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_077.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9929,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_080.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9534,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_082.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9737,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_088.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.974,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_109.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9901,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_110.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8614,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_114.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9984,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_116.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9431,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_127.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_140.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9937,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_144.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9998,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_162.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9642,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_175.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.988,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_180.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8876,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_183.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9789,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_186.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8876,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_195.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9755,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_197.jpg,Bacterial Leaf Blight,Rice Blast,0.6339,clarify,False
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_200.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9781,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_210.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9997,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_212.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9865,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_214.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9987,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_223.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_224.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_243.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9999,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_245.jpg,Bacterial Leaf Blight,Rice Blast,0.5866,clarify,False
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_252.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9987,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT2_263.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_001.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8868,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_003.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9127,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_018.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9337,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_020.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9799,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_025.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9578,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_026.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9928,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_038.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8729,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_040.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9996,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_049.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9961,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_064.jpg,Bacterial Leaf Blight,Rice Blast,0.6208,clarify,False
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_067.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9707,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_072.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9061,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_095.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9157,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_108.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_112.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9999,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_122.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9992,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_132.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9722,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_134.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9969,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_150.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9993,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_168.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9996,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_179.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9837,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_181.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.999,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_191.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.8061,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_201.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9848,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_234.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9859,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_236.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9901,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_240.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.881,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_243.JPG,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9999,answer,True
+test_set,data\rice\test\Bacterialblight\BACTERIALBLIGHT_254.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST1_026.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST1_036.jpg,Rice Blast,Rice Blast,0.9583,answer,True
+test_set,data\rice\test\Blast\BLAST1_037.JPG,Rice Blast,Rice Blast,0.9848,answer,True
+test_set,data\rice\test\Blast\BLAST1_051.JPG,Rice Blast,Rice Blast,0.9992,answer,True
+test_set,data\rice\test\Blast\BLAST1_088.jpg,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST1_090.jpg,Rice Blast,Rice Blast,0.9968,answer,True
+test_set,data\rice\test\Blast\BLAST1_094.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST1_104.jpg,Rice Blast,Rice Blast,0.9978,answer,True
+test_set,data\rice\test\Blast\BLAST1_110.jpg,Rice Blast,Rice Blast,0.6185,clarify,True
+test_set,data\rice\test\Blast\BLAST1_111.JPG,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST1_115.JPG,Rice Blast,Rice Blast,0.9976,answer,True
+test_set,data\rice\test\Blast\BLAST1_121.JPG,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST1_134.jpg,Rice Blast,Rice Blast,0.9919,answer,True
+test_set,data\rice\test\Blast\BLAST1_137.JPG,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST1_138.JPG,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST1_141.jpg,Rice Blast,Rice Blast,0.9994,answer,True
+test_set,data\rice\test\Blast\BLAST1_148.JPG,Rice Blast,Rice Blast,0.9995,answer,True
+test_set,data\rice\test\Blast\BLAST2_001.jpg,Rice Blast,Brown Spot,0.926,answer,False
+test_set,data\rice\test\Blast\BLAST2_055.jpg,Rice Blast,Rice Blast,0.9958,answer,True
+test_set,data\rice\test\Blast\BLAST2_064.JPG,Rice Blast,Rice Blast,0.7563,clarify,True
+test_set,data\rice\test\Blast\BLAST2_083.jpg,Rice Blast,Rice Blast,0.9995,answer,True
+test_set,data\rice\test\Blast\BLAST2_108.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST2_119.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST2_148.JPG,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST2_159.jpg,Rice Blast,Rice Blast,0.9749,answer,True
+test_set,data\rice\test\Blast\BLAST3_008.jpg,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST3_020.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST3_029.jpg,Rice Blast,Rice Blast,0.9992,answer,True
+test_set,data\rice\test\Blast\BLAST3_031.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST3_051.JPG,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST3_059.JPG,Rice Blast,Rice Blast,0.9995,answer,True
+test_set,data\rice\test\Blast\BLAST3_073.jpg,Rice Blast,Rice Blast,0.7228,clarify,True
+test_set,data\rice\test\Blast\BLAST3_079.jpg,Rice Blast,Rice Blast,0.9906,answer,True
+test_set,data\rice\test\Blast\BLAST3_083.jpg,Rice Blast,Rice Blast,0.9921,answer,True
+test_set,data\rice\test\Blast\BLAST3_084.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST3_092.jpg,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST3_100.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST3_107.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST3_118.jpg,Rice Blast,Rice Blast,0.9873,answer,True
+test_set,data\rice\test\Blast\BLAST3_134.jpg,Rice Blast,Rice Blast,0.9914,answer,True
+test_set,data\rice\test\Blast\BLAST3_149.JPG,Rice Blast,Rice Blast,0.9846,answer,True
+test_set,data\rice\test\Blast\BLAST4_025.jpg,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST4_038.jpg,Rice Blast,Rice Blast,0.9802,answer,True
+test_set,data\rice\test\Blast\BLAST4_039.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST4_047.jpg,Rice Blast,Rice Blast,0.9185,answer,True
+test_set,data\rice\test\Blast\BLAST4_057.JPG,Rice Blast,Rice Blast,0.9966,answer,True
+test_set,data\rice\test\Blast\BLAST4_060.JPG,Rice Blast,Rice Blast,0.9991,answer,True
+test_set,data\rice\test\Blast\BLAST4_063.JPG,Rice Blast,Rice Blast,0.9937,answer,True
+test_set,data\rice\test\Blast\BLAST4_104.jpg,Rice Blast,Rice Blast,0.9995,answer,True
+test_set,data\rice\test\Blast\BLAST4_109.JPG,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST4_150.JPG,Rice Blast,Rice Blast,0.991,answer,True
+test_set,data\rice\test\Blast\BLAST4_151.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST4_157.jpg,Rice Blast,Rice Blast,0.9977,answer,True
+test_set,data\rice\test\Blast\BLAST5_003.jpg,Rice Blast,Rice Blast,0.9976,answer,True
+test_set,data\rice\test\Blast\BLAST5_004.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST5_008.jpg,Rice Blast,Rice Blast,0.9996,answer,True
+test_set,data\rice\test\Blast\BLAST5_042.jpg,Rice Blast,Rice Blast,0.9991,answer,True
+test_set,data\rice\test\Blast\BLAST5_044.jpg,Rice Blast,Rice Blast,0.9536,answer,True
+test_set,data\rice\test\Blast\BLAST5_072.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST5_073.jpg,Rice Blast,Rice Blast,0.8233,answer,True
+test_set,data\rice\test\Blast\BLAST5_076.jpg,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST5_082.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST5_083.jpg,Rice Blast,Rice Blast,0.9967,answer,True
+test_set,data\rice\test\Blast\BLAST5_084.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST5_097.jpg,Rice Blast,Rice Blast,0.9926,answer,True
+test_set,data\rice\test\Blast\BLAST5_108.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST5_110.jpg,Rice Blast,Rice Blast,0.6185,clarify,True
+test_set,data\rice\test\Blast\BLAST5_140.JPG,Rice Blast,Rice Blast,0.9975,answer,True
+test_set,data\rice\test\Blast\BLAST5_146.JPG,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST6_002.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST6_003.jpg,Rice Blast,Rice Blast,0.9973,answer,True
+test_set,data\rice\test\Blast\BLAST6_005.jpg,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST6_017.jpg,Rice Blast,Brown Spot,0.8607,answer,False
+test_set,data\rice\test\Blast\BLAST6_027.jpg,Rice Blast,Rice Blast,0.99,answer,True
+test_set,data\rice\test\Blast\BLAST6_035.JPG,Rice Blast,Rice Blast,0.9971,answer,True
+test_set,data\rice\test\Blast\BLAST6_072.jpg,Rice Blast,Rice Blast,0.998,answer,True
+test_set,data\rice\test\Blast\BLAST6_075.jpg,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST6_080.jpg,Rice Blast,Rice Blast,0.9688,answer,True
+test_set,data\rice\test\Blast\BLAST6_081.jpg,Rice Blast,Rice Blast,0.9922,answer,True
+test_set,data\rice\test\Blast\BLAST6_086.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST6_101.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST6_127.JPG,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST6_133.JPG,Rice Blast,Rice Blast,0.9864,answer,True
+test_set,data\rice\test\Blast\BLAST6_137.JPG,Rice Blast,Rice Blast,0.9965,answer,True
+test_set,data\rice\test\Blast\BLAST6_144.JPG,Rice Blast,Rice Blast,0.7505,clarify,True
+test_set,data\rice\test\Blast\BLAST6_145.JPG,Rice Blast,Rice Blast,0.9452,answer,True
+test_set,data\rice\test\Blast\BLAST7_032.jpg,Rice Blast,Rice Blast,0.9969,answer,True
+test_set,data\rice\test\Blast\BLAST7_039.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST7_054.JPG,Rice Blast,Rice Blast,0.9285,answer,True
+test_set,data\rice\test\Blast\BLAST7_076.jpg,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST7_110.jpg,Rice Blast,Rice Blast,0.5524,clarify,True
+test_set,data\rice\test\Blast\BLAST7_117.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST7_119.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST7_123.JPG,Rice Blast,Rice Blast,0.9995,answer,True
+test_set,data\rice\test\Blast\BLAST7_124.jpg,Rice Blast,Rice Blast,0.9486,answer,True
+test_set,data\rice\test\Blast\BLAST7_133.JPG,Rice Blast,Rice Blast,0.989,answer,True
+test_set,data\rice\test\Blast\BLAST7_147.JPG,Rice Blast,Rice Blast,0.9811,answer,True
+test_set,data\rice\test\Blast\BLAST7_151.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST8_002.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST8_006.jpg,Rice Blast,Rice Blast,0.9962,answer,True
+test_set,data\rice\test\Blast\BLAST8_013.jpg,Rice Blast,Rice Blast,0.6669,clarify,True
+test_set,data\rice\test\Blast\BLAST8_016.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST8_018.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST8_024.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST8_045.JPG,Rice Blast,Rice Blast,0.9987,answer,True
+test_set,data\rice\test\Blast\BLAST8_046.jpg,Rice Blast,Rice Blast,0.9934,answer,True
+test_set,data\rice\test\Blast\BLAST8_050.JPG,Rice Blast,Rice Blast,0.9996,answer,True
+test_set,data\rice\test\Blast\BLAST8_052.jpg,Rice Blast,Rice Blast,0.9481,answer,True
+test_set,data\rice\test\Blast\BLAST8_063.JPG,Rice Blast,Rice Blast,0.9958,answer,True
+test_set,data\rice\test\Blast\BLAST8_076.jpg,Rice Blast,Rice Blast,0.9992,answer,True
+test_set,data\rice\test\Blast\BLAST8_080.jpg,Rice Blast,Rice Blast,0.9286,answer,True
+test_set,data\rice\test\Blast\BLAST8_098.jpg,Rice Blast,Rice Blast,0.9971,answer,True
+test_set,data\rice\test\Blast\BLAST8_111.JPG,Rice Blast,Rice Blast,0.9981,answer,True
+test_set,data\rice\test\Blast\BLAST8_116.jpg,Rice Blast,Rice Blast,0.9858,answer,True
+test_set,data\rice\test\Blast\BLAST8_119.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST8_122.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST8_131.jpg,Rice Blast,Rice Blast,0.982,answer,True
+test_set,data\rice\test\Blast\BLAST8_133.JPG,Rice Blast,Rice Blast,0.9867,answer,True
+test_set,data\rice\test\Blast\BLAST8_136.JPG,Rice Blast,Rice Blast,0.9992,answer,True
+test_set,data\rice\test\Blast\BLAST8_146.JPG,Rice Blast,Rice Blast,0.9998,answer,True
+test_set,data\rice\test\Blast\BLAST8_148.JPG,Rice Blast,Rice Blast,0.9992,answer,True
+test_set,data\rice\test\Blast\BLAST8_150.JPG,Rice Blast,Rice Blast,0.9326,answer,True
+test_set,data\rice\test\Blast\BLAST8_159.jpg,Rice Blast,Rice Blast,0.9938,answer,True
+test_set,data\rice\test\Blast\BLAST8_160.jpg,Rice Blast,Brown Spot,0.8709,answer,False
+test_set,data\rice\test\Blast\BLAST9_019.jpg,Rice Blast,Rice Blast,0.8601,answer,True
+test_set,data\rice\test\Blast\BLAST9_021.jpg,Rice Blast,Rice Blast,0.9369,answer,True
+test_set,data\rice\test\Blast\BLAST9_028.jpg,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST9_041.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST9_043.JPG,Rice Blast,Rice Blast,0.9991,answer,True
+test_set,data\rice\test\Blast\BLAST9_056.JPG,Rice Blast,Rice Blast,0.9979,answer,True
+test_set,data\rice\test\Blast\BLAST9_058.JPG,Rice Blast,Rice Blast,0.9997,answer,True
+test_set,data\rice\test\Blast\BLAST9_060.JPG,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST9_065.JPG,Rice Blast,Rice Blast,0.9724,answer,True
+test_set,data\rice\test\Blast\BLAST9_080.jpg,Rice Blast,Rice Blast,0.9942,answer,True
+test_set,data\rice\test\Blast\BLAST9_084.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST9_089.jpg,Rice Blast,Rice Blast,0.8629,answer,True
+test_set,data\rice\test\Blast\BLAST9_093.jpg,Rice Blast,Rice Blast,0.9082,answer,True
+test_set,data\rice\test\Blast\BLAST9_103.jpg,Rice Blast,Rice Blast,0.9966,answer,True
+test_set,data\rice\test\Blast\BLAST9_104.jpg,Rice Blast,Rice Blast,0.9999,answer,True
+test_set,data\rice\test\Blast\BLAST9_112.jpg,Rice Blast,Rice Blast,0.9971,answer,True
+test_set,data\rice\test\Blast\BLAST9_136.JPG,Rice Blast,Rice Blast,0.9993,answer,True
+test_set,data\rice\test\Blast\BLAST9_142.JPG,Rice Blast,Rice Blast,0.997,answer,True
+test_set,data\rice\test\Blast\BLAST9_148.JPG,Rice Blast,Rice Blast,1.0,answer,True
+test_set,data\rice\test\Blast\BLAST9_152.jpg,Rice Blast,Bacterial Leaf Blight,0.667,clarify,False
+test_set,data\rice\test\Brownspot\BROWNSPOT1_026.jpg,Brown Spot,Brown Spot,0.9696,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_036.jpg,Brown Spot,Brown Spot,0.9986,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_037.jpg,Brown Spot,Brown Spot,0.9888,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_051.jpg,Brown Spot,Brown Spot,0.9967,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_088.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_090.jpg,Brown Spot,Brown Spot,0.998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_094.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_104.jpg,Brown Spot,Brown Spot,0.9929,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_110.jpg,Brown Spot,Brown Spot,0.997,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_111.jpg,Brown Spot,Brown Spot,0.8308,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_115.jpg,Brown Spot,Brown Spot,0.9741,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_121.jpg,Brown Spot,Brown Spot,0.9173,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_134.jpg,Brown Spot,Brown Spot,0.9998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_137.jpg,Brown Spot,Brown Spot,0.9989,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_138.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_141.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_148.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT1_161.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_015.jpg,Brown Spot,Brown Spot,0.9954,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_024.jpg,Brown Spot,Brown Spot,0.9963,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_043.jpg,Brown Spot,Brown Spot,0.9926,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_068.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_079.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_108.jpg,Brown Spot,Brown Spot,0.8553,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_119.jpg,Brown Spot,Brown Spot,0.8038,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_128.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_140.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_149.jpg,Brown Spot,Brown Spot,0.9995,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_151.jpg,Brown Spot,Brown Spot,0.9959,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_171.jpg,Brown Spot,Brown Spot,0.9983,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_179.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_193.jpg,Brown Spot,Brown Spot,0.9989,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT2_199.jpg,Brown Spot,Brown Spot,0.9967,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_003.jpg,Brown Spot,Brown Spot,0.5839,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_004.jpg,Brown Spot,Brown Spot,0.9984,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_012.jpg,Brown Spot,Brown Spot,0.7402,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_020.jpg,Brown Spot,Brown Spot,0.9202,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_027.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_038.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_054.jpg,Brown Spot,Brown Spot,0.9958,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_069.jpg,Brown Spot,Brown Spot,0.9986,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_105.jpg,Brown Spot,Brown Spot,0.8994,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_118.jpg,Brown Spot,Brown Spot,0.999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_119.jpg,Brown Spot,Brown Spot,0.9879,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_127.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_137.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_140.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_143.jpg,Brown Spot,Brown Spot,0.9998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_184.jpg,Brown Spot,Brown Spot,0.9997,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT3_189.jpg,Brown Spot,Brown Spot,0.9992,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_030.jpg,Brown Spot,Brown Spot,0.9816,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_031.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_037.jpg,Brown Spot,Brown Spot,0.9888,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_043.jpg,Brown Spot,Brown Spot,0.9684,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_044.jpg,Brown Spot,Brown Spot,0.8258,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_048.jpg,Brown Spot,Brown Spot,0.9997,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_082.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_084.jpg,Brown Spot,Brown Spot,0.9919,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_112.jpg,Brown Spot,Brown Spot,0.9913,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_113.jpg,Brown Spot,Brown Spot,0.9058,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_116.jpg,Brown Spot,Brown Spot,0.9955,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_122.jpg,Brown Spot,Brown Spot,0.9646,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_123.jpg,Brown Spot,Brown Spot,0.973,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_124.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_137.jpg,Brown Spot,Brown Spot,0.9989,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_148.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_150.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_180.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT4_186.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_002.jpg,Brown Spot,Brown Spot,0.9783,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_003.jpg,Brown Spot,Brown Spot,0.5839,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_005.jpg,Brown Spot,Brown Spot,0.9992,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_017.jpg,Brown Spot,Brown Spot,0.9815,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_027.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_035.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_072.jpg,Brown Spot,Brown Spot,0.9994,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_075.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_080.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_081.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_086.jpg,Brown Spot,Brown Spot,0.9994,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_101.jpg,Brown Spot,Brown Spot,0.7034,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_127.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_133.jpg,Brown Spot,Brown Spot,0.7438,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_137.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_144.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_145.jpg,Brown Spot,Brown Spot,0.9995,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_192.jpg,Brown Spot,Brown Spot,0.9998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT5_199.jpg,Brown Spot,Brown Spot,0.9984,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_014.jpg,Brown Spot,Brown Spot,0.8628,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_036.jpg,Brown Spot,Brown Spot,0.9997,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_070.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_077.jpg,Brown Spot,Brown Spot,0.9996,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_079.jpg,Brown Spot,Brown Spot,0.7676,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_083.jpg,Brown Spot,Brown Spot,0.9296,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_084.jpg,Brown Spot,Brown Spot,0.9283,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_093.jpg,Brown Spot,Brown Spot,0.999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_107.jpg,Brown Spot,Brown Spot,0.7157,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_111.jpg,Brown Spot,Brown Spot,0.5994,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_122.jpg,Brown Spot,Brown Spot,0.9654,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_126.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_133.jpg,Brown Spot,Rice Blast,0.6725,clarify,False
+test_set,data\rice\test\Brownspot\BROWNSPOT6_136.jpg,Brown Spot,Brown Spot,0.9961,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_138.jpg,Brown Spot,Brown Spot,0.9998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_144.jpg,Brown Spot,Brown Spot,0.9998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_165.jpg,Brown Spot,Brown Spot,0.9995,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_166.jpg,Brown Spot,Brown Spot,0.9913,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_170.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_172.jpg,Brown Spot,Brown Spot,0.6675,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_183.jpg,Brown Spot,Brown Spot,0.9925,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_196.jpg,Brown Spot,Brown Spot,0.9978,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT6_200.jpg,Brown Spot,Brown Spot,0.873,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_018.jpg,Brown Spot,Brown Spot,0.9997,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_031.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_036.jpg,Brown Spot,Brown Spot,0.9972,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_039.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_042.jpg,Brown Spot,Brown Spot,0.998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_051.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_053.jpg,Brown Spot,Brown Spot,0.995,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_056.jpg,Brown Spot,Brown Spot,0.9985,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_066.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_068.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_070.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_079.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_080.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_099.jpg,Brown Spot,Brown Spot,0.9997,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_101.jpg,Brown Spot,Brown Spot,0.5336,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_108.jpg,Brown Spot,Rice Blast,0.783,clarify,False
+test_set,data\rice\test\Brownspot\BROWNSPOT7_119.jpg,Brown Spot,Brown Spot,0.9973,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_121.jpg,Brown Spot,Brown Spot,0.9105,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_123.jpg,Brown Spot,Brown Spot,0.9377,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_138.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_140.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_145.jpg,Brown Spot,Brown Spot,0.9829,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_146.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_158.jpg,Brown Spot,Brown Spot,0.7902,clarify,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_160.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_169.jpg,Brown Spot,Brown Spot,0.9998,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_184.jpg,Brown Spot,Brown Spot,0.9239,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_187.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\BROWNSPOT7_192.jpg,Brown Spot,Brown Spot,0.9989,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_015.jpg,Brown Spot,Brown Spot,0.9886,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_028.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_032.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_042.jpg,Brown Spot,Brown Spot,0.9998,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_052.jpg,Brown Spot,Brown Spot,0.9964,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_054.jpg,Brown Spot,Brown Spot,0.9966,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_069.jpg,Brown Spot,Brown Spot,0.9804,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_084.jpg,Brown Spot,Brown Spot,0.9986,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_088.jpg,Brown Spot,Brown Spot,0.9981,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_093.jpg,Brown Spot,Brown Spot,0.9999,answer,True
+test_set,data\rice\test\Brownspot\brownspot_orig_099.jpg,Brown Spot,Brown Spot,0.9997,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_011.jpg,Brown Spot,Brown Spot,0.8711,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_016.jpg,Brown Spot,Brown Spot,0.9825,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_026.jpg,Brown Spot,Brown Spot,0.9997,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_036.jpg,Brown Spot,Brown Spot,0.992,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_060.jpg,Brown Spot,Brown Spot,1.0,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_071.jpg,Brown Spot,Brown Spot,0.9982,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_078.jpg,Brown Spot,Brown Spot,0.992,answer,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_088.jpg,Brown Spot,Brown Spot,0.631,clarify,True
+test_set,data\rice\test\Brownspot\brownspot_rotated_089.jpg,Brown Spot,Brown Spot,0.9954,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_026.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_036.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_037.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_051.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_062.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_081.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_088.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_090.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_094.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_104.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_110.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_111.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_115.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_121.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_134.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_137.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_138.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9996,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_141.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9997,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_148.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9921,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_161.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_215.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_224.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_243.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9992,answer,True
+test_set,data\rice\test\Tungro\TUNGRO1_268.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_002.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9972,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_031.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9877,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_042.jpg,Tungro Virus Disease,Tungro Virus Disease,0.8588,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_049.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_051.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9997,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_063.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_072.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_074.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_094.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_102.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_116.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_117.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_122.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9975,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_126.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9916,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_127.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9969,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_135.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_143.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9992,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_150.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_161.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_177.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_192.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9996,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_228.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_241.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_242.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_250.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_260.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_263.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO2_266.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_030.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_035.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_075.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9962,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_076.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9952,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_077.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_083.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_089.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_090.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_094.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_105.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_128.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9992,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_130.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9997,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_158.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9997,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_159.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9995,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_162.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_168.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9996,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_169.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_170.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_183.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_194.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_196.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9994,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_226.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_232.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_248.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9994,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_249.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_251.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_263.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO3_273.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9996,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_004.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_025.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_041.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9925,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_044.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_049.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9936,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_050.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9878,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_055.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9944,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_065.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_070.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9994,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_096.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_102.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_106.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9992,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_113.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_114.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_130.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9991,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_161.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_168.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_183.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_205.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9996,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_239.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9989,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_246.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_248.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_252.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_253.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_262.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_275.JPG,Tungro Virus Disease,Tungro Virus Disease,0.999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO4_276.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9993,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_100.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9977,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_110.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9959,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_114.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_120.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9853,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_123.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_125.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_130.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_15.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9998,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_150.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9788,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_154.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9959,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_156.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_166.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_178.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9748,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_181.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_198.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_2.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_33.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9995,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_36.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9992,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_41.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9994,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_47.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9999,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_49.JPG,Tungro Virus Disease,Tungro Virus Disease,0.9977,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_58.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9756,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_60.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9994,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_62.jpg,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+test_set,data\rice\test\Tungro\TUNGRO5_81.JPG,Tungro Virus Disease,Tungro Virus Disease,1.0,answer,True
+hard_set,eval\hard_set\Bacterialblight\sb_wb_12.jpg,Bacterial Leaf Blight,Rice Blast,0.989,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_128.jpg,Bacterial Leaf Blight,Tungro Virus Disease,0.533,clarify,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_141.jpg,Bacterial Leaf Blight,Rice Blast,0.9378,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_149.jpg,Bacterial Leaf Blight,Rice Blast,0.9857,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_160.jpg,Bacterial Leaf Blight,Rice Blast,0.8107,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_168.jpg,Bacterial Leaf Blight,Bacterial Leaf Blight,0.9715,answer,True
+hard_set,eval\hard_set\Bacterialblight\sb_wb_188.jpg,Bacterial Leaf Blight,Rice Blast,0.9872,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_21.jpg,Bacterial Leaf Blight,Rice Blast,0.9738,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_3.jpg,Bacterial Leaf Blight,Rice Blast,0.6742,clarify,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_30.jpg,Bacterial Leaf Blight,Tungro Virus Disease,0.9497,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_36.jpg,Bacterial Leaf Blight,Rice Blast,0.7767,clarify,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_42.jpg,Bacterial Leaf Blight,Rice Blast,0.9799,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_45.jpg,Bacterial Leaf Blight,Rice Blast,0.9543,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_54.jpg,Bacterial Leaf Blight,Rice Blast,0.9828,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_56.jpg,Bacterial Leaf Blight,Rice Blast,0.7947,clarify,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_58.jpg,Bacterial Leaf Blight,Rice Blast,0.9668,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_69.jpg,Bacterial Leaf Blight,Rice Blast,0.8437,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_73.jpg,Bacterial Leaf Blight,Rice Blast,0.9924,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_76.jpg,Bacterial Leaf Blight,Rice Blast,0.8485,answer,False
+hard_set,eval\hard_set\Bacterialblight\sb_wb_81.jpg,Bacterial Leaf Blight,Rice Blast,0.9917,answer,False
+hard_set,eval\hard_set\Blast\rb_wb_1.jpg,Rice Blast,Rice Blast,0.993,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_101.jpg,Rice Blast,Rice Blast,0.9867,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_109.jpg,Rice Blast,Rice Blast,0.978,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_113.jpg,Rice Blast,Rice Blast,0.9924,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_123.jpg,Rice Blast,Rice Blast,0.9547,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_133.jpg,Rice Blast,Rice Blast,0.7519,clarify,True
+hard_set,eval\hard_set\Blast\rb_wb_143.jpg,Rice Blast,Rice Blast,0.8985,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_151.jpg,Rice Blast,Bacterial Leaf Blight,0.893,answer,False
+hard_set,eval\hard_set\Blast\rb_wb_161.jpg,Rice Blast,Rice Blast,0.9425,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_172.jpg,Rice Blast,Rice Blast,0.9925,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_182.jpg,Rice Blast,Rice Blast,0.9822,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_19.jpg,Rice Blast,Rice Blast,0.9977,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_190.jpg,Rice Blast,Rice Blast,0.7093,clarify,True
+hard_set,eval\hard_set\Blast\rb_wb_192.jpg,Rice Blast,Rice Blast,0.9286,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_38.jpg,Rice Blast,Rice Blast,0.8284,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_43.jpg,Rice Blast,Tungro Virus Disease,0.5132,clarify,False
+hard_set,eval\hard_set\Blast\rb_wb_47.jpg,Rice Blast,Tungro Virus Disease,0.9435,answer,False
+hard_set,eval\hard_set\Blast\rb_wb_74.jpg,Rice Blast,Rice Blast,0.9965,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_86.jpg,Rice Blast,Rice Blast,0.9299,answer,True
+hard_set,eval\hard_set\Blast\rb_wb_96.jpg,Rice Blast,Rice Blast,0.9971,answer,True
+hard_set,eval\hard_set\Brownspot\bs_wb_1.jpg,Brown Spot,Rice Blast,0.9817,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_14.jpg,Brown Spot,Rice Blast,0.9892,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_18.jpg,Brown Spot,Rice Blast,0.5052,clarify,False
+hard_set,eval\hard_set\Brownspot\bs_wb_25.jpg,Brown Spot,Rice Blast,0.8999,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_33.jpg,Brown Spot,Bacterial Leaf Blight,0.9524,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_38.jpg,Brown Spot,Rice Blast,0.8348,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_42.jpg,Brown Spot,Tungro Virus Disease,0.6464,clarify,False
+hard_set,eval\hard_set\Brownspot\bs_wb_47.jpg,Brown Spot,Bacterial Leaf Blight,0.9698,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_51.jpg,Brown Spot,Bacterial Leaf Blight,0.4676,reject,False
+hard_set,eval\hard_set\Brownspot\bs_wb_57.jpg,Brown Spot,Rice Blast,0.9189,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_59.jpg,Brown Spot,Rice Blast,0.6501,clarify,False
+hard_set,eval\hard_set\Brownspot\bs_wb_6.jpg,Brown Spot,Rice Blast,0.9988,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_61.jpg,Brown Spot,Bacterial Leaf Blight,0.6031,clarify,False
+hard_set,eval\hard_set\Brownspot\bs_wb_75.jpg,Brown Spot,Rice Blast,0.991,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_8.jpg,Brown Spot,Rice Blast,0.9974,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_80.jpg,Brown Spot,Brown Spot,0.6186,clarify,True
+hard_set,eval\hard_set\Brownspot\bs_wb_85.jpg,Brown Spot,Rice Blast,0.9862,answer,False
+hard_set,eval\hard_set\Brownspot\bs_wb_89.jpg,Brown Spot,Rice Blast,0.6497,clarify,False
+hard_set,eval\hard_set\Tungro\rt_wb_104.jpg,Tungro Virus Disease,Rice Blast,0.9693,answer,False
+hard_set,eval\hard_set\Tungro\rt_wb_108.jpg,Tungro Virus Disease,Bacterial Leaf Blight,0.9825,answer,False
+hard_set,eval\hard_set\Tungro\rt_wb_113.jpg,Tungro Virus Disease,Rice Blast,0.7187,clarify,False
+hard_set,eval\hard_set\Tungro\rt_wb_116.jpg,Tungro Virus Disease,Rice Blast,0.7405,clarify,False
+hard_set,eval\hard_set\Tungro\rt_wb_16.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9898,answer,True
+hard_set,eval\hard_set\Tungro\rt_wb_2.jpg,Tungro Virus Disease,Rice Blast,0.6592,clarify,False
+hard_set,eval\hard_set\Tungro\rt_wb_20.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9005,answer,True
+hard_set,eval\hard_set\Tungro\rt_wb_22.jpg,Tungro Virus Disease,Tungro Virus Disease,0.7914,clarify,True
+hard_set,eval\hard_set\Tungro\rt_wb_31.jpg,Tungro Virus Disease,Bacterial Leaf Blight,0.8912,answer,False
+hard_set,eval\hard_set\Tungro\rt_wb_38.jpg,Tungro Virus Disease,Rice Blast,0.5673,clarify,False
+hard_set,eval\hard_set\Tungro\rt_wb_42.jpg,Tungro Virus Disease,Tungro Virus Disease,0.6389,clarify,True
+hard_set,eval\hard_set\Tungro\rt_wb_48.jpg,Tungro Virus Disease,Rice Blast,0.9149,answer,False
+hard_set,eval\hard_set\Tungro\rt_wb_53.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9853,answer,True
+hard_set,eval\hard_set\Tungro\rt_wb_65.jpg,Tungro Virus Disease,Tungro Virus Disease,0.4806,reject,True
+hard_set,eval\hard_set\Tungro\rt_wb_72.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9836,answer,True
+hard_set,eval\hard_set\Tungro\rt_wb_74.jpg,Tungro Virus Disease,Bacterial Leaf Blight,0.6087,clarify,False
+hard_set,eval\hard_set\Tungro\rt_wb_83.jpg,Tungro Virus Disease,Tungro Virus Disease,0.9393,answer,True
+hard_set,eval\hard_set\Tungro\rt_wb_90.jpg,Tungro Virus Disease,Bacterial Leaf Blight,0.7973,clarify,False
+hard_set,eval\hard_set\Tungro\rt_wb_94.jpg,Tungro Virus Disease,Tungro Virus Disease,0.5632,clarify,True
+hard_set,eval\hard_set\Tungro\rt_wb_97.jpg,Tungro Virus Disease,Rice Blast,0.9395,answer,False
+not_rice,eval\hard_set\not_rice\images (1).jpeg,not_rice,Rice Blast,0.8778,answer,
+not_rice,eval\hard_set\not_rice\images (10).jpeg,not_rice,Brown Spot,0.4416,reject,
+not_rice,eval\hard_set\not_rice\images (11).jpeg,not_rice,Bacterial Leaf Blight,0.789,clarify,
+not_rice,eval\hard_set\not_rice\images (12).jpeg,not_rice,Bacterial Leaf Blight,0.7558,clarify,
+not_rice,eval\hard_set\not_rice\images (13).jpeg,not_rice,Bacterial Leaf Blight,0.76,clarify,
+not_rice,eval\hard_set\not_rice\images (14).jpeg,not_rice,Brown Spot,0.9881,answer,
+not_rice,eval\hard_set\not_rice\images (15).jpeg,not_rice,Rice Blast,0.7141,clarify,
+not_rice,eval\hard_set\not_rice\images (16).jpeg,not_rice,Rice Blast,0.8568,answer,
+not_rice,eval\hard_set\not_rice\images (17).jpeg,not_rice,Brown Spot,0.8771,answer,
+not_rice,eval\hard_set\not_rice\images (18).jpeg,not_rice,Bacterial Leaf Blight,0.9892,answer,
+not_rice,eval\hard_set\not_rice\images (2).jpeg,not_rice,Rice Blast,0.7102,clarify,
+not_rice,eval\hard_set\not_rice\images (3).jpeg,not_rice,Rice Blast,0.563,clarify,
+not_rice,eval\hard_set\not_rice\images (4).jpeg,not_rice,Brown Spot,0.9818,answer,
+not_rice,eval\hard_set\not_rice\images (5).jpeg,not_rice,Rice Blast,0.8638,answer,
+not_rice,eval\hard_set\not_rice\images (6).jpeg,not_rice,Bacterial Leaf Blight,0.9815,answer,
+not_rice,eval\hard_set\not_rice\images (7).jpeg,not_rice,Bacterial Leaf Blight,0.5025,clarify,
+not_rice,eval\hard_set\not_rice\images (8).jpeg,not_rice,Rice Blast,0.86,answer,
+not_rice,eval\hard_set\not_rice\images (9).jpeg,not_rice,Rice Blast,0.4895,reject,
+not_rice,eval\hard_set\not_rice\images.jpeg,not_rice,Rice Blast,0.5978,clarify,
