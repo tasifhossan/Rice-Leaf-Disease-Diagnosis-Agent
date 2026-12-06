@@ -1,0 +1,30 @@
+{
+  "Bacterialblight": {
+    "display_name": "Bacterial Leaf Blight",
+    "symptoms": "Water-soaked yellow-to-white stripes along leaf margins that turn dry and grayish-white as lesions expand.",
+    "cause": "Bacterium Xanthomonas oryzae pv. oryzae, spread by rain splash, wind, and contaminated irrigation water.",
+    "treatment": "Drain excess standing water if feasible, avoid excessive nitrogen top-dressing, and consult a local agricultural extension officer before applying any bactericide.",
+    "prevention": "Plant resistant rice varieties, use clean disease-free seed, balance nitrogen and potassium fertilizers, and maintain proper field drainage."
+  },
+  "Blast": {
+    "display_name": "Rice Blast",
+    "symptoms": "Spindle- or diamond-shaped lesions with gray or whitish centers and dark brown borders on leaves; severe cases affect nodes or panicles.",
+    "cause": "Fungus Magnaporthe oryzae, favored by high humidity, prolonged leaf wetness, and dense canopies.",
+    "treatment": "Avoid additional nitrogen application, manage water levels to reduce canopy humidity, and consult an agricultural extension officer about appropriate fungicides if infection is spreading.",
+    "prevention": "Use blast-resistant cultivars, avoid overly dense planting and excessive nitrogen, and remove infected crop residue after harvest."
+  },
+  "Brownspot": {
+    "display_name": "Brown Spot",
+    "symptoms": "Small, circular to oval dark brown spots on leaves, often surrounded by a yellow halo, which may coalesce in severe infections.",
+    "cause": "Fungus Bipolaris oryzae, commonly associated with nutrient-deficient (especially potassium- or silicon-poor) or drought-stressed soils.",
+    "treatment": "Correct soil nutrient deficiencies (particularly potassium and balanced NPK), maintain consistent irrigation, and seek extension officer guidance if fungicide treatment is needed.",
+    "prevention": "Use healthy or treated seed, improve soil fertility and organic matter, avoid water stress, and practice good field sanitation."
+  },
+  "Tungro": {
+    "display_name": "Tungro Virus Disease",
+    "symptoms": "Yellow-to-orange leaf discoloration starting from leaf tips, stunted plant growth, reduced tillering, and poorly filled grains.",
+    "cause": "Rice tungro bacilliform and spherical viruses transmitted primarily by the green leafhopper (Nephotettix spp.).",
+    "treatment": "Infected plants cannot be cured; focus on green leafhopper vector control (following local extension officer recommendations), rogueing severely infected hills early, and preventing movement of leafhoppers to healthy fields.",
+    "prevention": "Plant tungro-resistant varieties, synchronize planting across neighboring fields, monitor and control green leafhopper populations early, and plow under stubble after harvest."
+  }
+}

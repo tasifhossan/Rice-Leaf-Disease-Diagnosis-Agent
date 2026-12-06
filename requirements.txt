@@ -1,0 +1,10 @@
+google-genai
+gradio
+tensorflow   # or ai-edge-litert
+pillow
+numpy
+requests
+scikit-learn
+pandas
+matplotlib
+python-dotenv
