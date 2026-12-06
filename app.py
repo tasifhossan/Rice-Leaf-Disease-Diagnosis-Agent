@@ -157,6 +157,7 @@ with gr.Blocks(title="Rice Leaf Disease Diagnosis Agent") as demo:
     with gr.Row():
         with gr.Column(scale=1):
             image_input = gr.Image(type="filepath", label="Upload Rice Leaf Photo")
+            gr.Markdown("Use a close-up, roughly square photo of one leaf in good light.")
             city_input = gr.Textbox(
                 label="City (optional, for weather-adjusted advice)",
                 placeholder="e.g., Dhaka",

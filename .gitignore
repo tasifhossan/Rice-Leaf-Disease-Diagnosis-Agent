@@ -4,4 +4,7 @@ __pycache__/
 .venv/
 venv/
 .gradio/
-data/rice/
+data/
+!data/treatments.json
+model/*.keras
+model/*.h5

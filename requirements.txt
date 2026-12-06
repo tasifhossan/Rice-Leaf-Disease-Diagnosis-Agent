@@ -1,10 +1,10 @@
-google-genai
-gradio
-tensorflow   # or ai-edge-litert
-pillow
-numpy
-requests
-scikit-learn
-pandas
-matplotlib
-python-dotenv
+tensorflow>=2.21.0
+numpy>=2.5.3
+pillow>=13.0.0
+requests>=2.32.3
+google-genai>=3.7.0
+python-dotenv>=1.0.1
+gradio>=6.33.0
+matplotlib>=3.11.2
+pandas>=3.1.2
+scikit-learn>=1.9.1
